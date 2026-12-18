@@ -6,6 +6,8 @@ This project turns synchronized underwater camera and forward-looking sonar (FLS
 
 ![Reef mapping replay](mapping-preview.gif)
 
+[Full-resolution close-up of the final reef map](mapping-final.png)
+
 The pipeline covers sensor capture with reference depth and poses, metric depth estimation, online point-cloud fusion, offline refinement, and held-out evaluation. The camera contributes appearance and shape cues. FLS contributes range and bearing within limited coverage. The public gallery includes the sensor inputs, reference depth, RGB-only estimates and RGB–FLS estimates on the same depth scale.
 
 [Reef depth comparison](depth-reef.png) · [Helicopter depth comparison](depth-helicopter.png) · [Map comparison](mapping-comparison.png)
