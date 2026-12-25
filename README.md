@@ -1,12 +1,12 @@
 # 水下 RGB–FLS 深度估计与三维建图
 
-[English](README.en.md) · [仿真工具与采集管线](PIPELINE.md) · [建图视频](mapping-demo.mp4) · [仿真样例](simulation-samples.zip) · [3DGS 新视角](#3dgs-重建与新视角渲染) · [评估协议](EVALUATION.md)
+[English](README.en.md) · [仿真工具与采集管线](PIPELINE.md) · [在线播放建图视频](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [仿真样例](simulation-samples.zip) · [3DGS 新视角](#3dgs-重建与新视角渲染) · [评估协议](EVALUATION.md)
 
 用同步的水下 RGB、前视声呐（FLS）和相机位姿恢复公制深度，把不同航点的观测对齐成彩色三维地图，并从重建场景渲染未参与拟合的新视角。新版 **1080p · 30 fps** 演示重采了同一片珊瑚礁，左侧对照 RGB 和 FLS，右侧显示 AUV 第三人称追踪画面和俯视航线。中间回放在线地图的累积，停采后切至离线成图，并环绕拉近查看礁体细节。
 
-[![点击播放珊瑚礁建图视频，中间为彩色点云，左侧为 RGB 与声呐，右侧为 AUV 追踪画面和俯视航线](assets/demo/mapping-dashboard.png)](mapping-demo.mp4)
+[![点击打开珊瑚礁建图播放器，中间为彩色点云，左侧为 RGB 与声呐，右侧为 AUV 追踪画面和俯视航线](assets/demo/mapping-dashboard.png)](https://herbert23h.github.io/underwater-rgb-fls-mapping/)
 
-[播放完整视频](mapping-demo.mp4) · [查看五视窗截图](assets/demo/mapping-dashboard.png) · [查看最终礁体高清近景](mapping-final.png)
+[浏览器在线播放](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [下载 MP4](https://herbert23h.github.io/underwater-rgb-fls-mapping/mapping-demo.mp4) · [查看最终礁体高清近景](mapping-final.png)
 
 **可运行的工业仿真工具**覆盖 GLB 生成和网格检查、UE5 导入尺寸核对、自动航迹候选、四水体采集验收和小批量发布。工具页附工业涵管资产、实采样例、实际生产批次记录与一组失败排查案例。 [打开工具页](PIPELINE.md)
 
@@ -17,7 +17,7 @@
 | **1. 数据集** | HoloOcean 同步采集 RGB、FLS、相机位姿与仿真深度真值。在四种水体 W0–W3 下复采，并按航迹家族划分训练、验证与测试。当前研究索引共 **15,689** 个样本，Train / Val / Test 为 **10,945 / 2,344 / 2,400**。 | [公开的 6 帧样例](simulation-samples.zip) |
 | **2. 标定与同步** | 按仿真 tick 配对传感器数据。使用相机内参反投影像素，用 RGB–FLS 外参关联两种观测，再用逐帧位姿把三维点变换到统一坐标。 | [逐帧标定样例](assets/calibration/simulated-rig-example.json) · [坐标与单位](EVALUATION.md#标定和坐标) |
 | **3. 公制深度估计** | RGB 提供图像结构与全视场覆盖，FLS 在声学视场和量程内提供距离证据，融合后输出相机全图的公制光轴深度。 | [珊瑚礁](depth-reef.png) · [直升机](depth-helicopter.png) |
-| **4. 点云配准与拼接** | 根据已知位姿将逐帧彩色点云配准到同一坐标系。在线版按历史视角确认几何，停采后结合前后视角细化，经体素融合分别导出两份彩色 PLY。 | [建图回放](mapping-demo.mp4) · [留出视角对比](mapping-comparison.png) |
+| **4. 点云配准与拼接** | 根据已知位姿将逐帧彩色点云配准到同一坐标系。在线版按历史视角确认几何，停采后结合前后视角细化，经体素融合分别导出两份彩色 PLY。 | [建图回放](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [留出视角对比](mapping-comparison.png) |
 | **5. 3DGS 渲染** | 在参考航点将 RGB–FLS 深度反投影到统一坐标，初始化高斯中心。比较前馈生成与逐场景优化在留出视角的画质、几何误差和首次出图时间。 | [前馈与优化对照](assets/3dgs/matched-reef.jpg) · [高斯场景 PLY](assets/3dgs/reef-w3-gaussians.ply) |
 
 ## 数据覆盖与仿真标定

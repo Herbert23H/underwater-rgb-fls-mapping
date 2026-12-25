@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="珊瑚礁 RGB–FLS 建图演示，含 AUV 追踪、俯视航线和离线点云环视。">
+  <title>珊瑚礁建图演示 · RGB–FLS</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0b161e; color: #ecf5f5; }
+    body { margin: 0; }
+    main { max-width: 1100px; margin: auto; padding: clamp(18px, 4vw, 44px); }
+    header { display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: clamp(1.6rem, 3.8vw, 2.65rem); letter-spacing: -.035em; }
+    p { color: #adc3ca; }
+    a { color: #81e3cd; text-underline-offset: .25em; }
+    video { margin-top: 12px; width: 100%; aspect-ratio: 16 / 9; display: block; background: #081117; border: 1px solid #29434b; border-radius: 12px; }
+    .actions { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>珊瑚礁建图演示</h1>
+      <a href="https://github.com/Herbert23H/underwater-rgb-fls-mapping">GitHub 仓库</a>
+    </header>
+    <p>Coral reef survey · RGB–FLS · 1080p / 30 fps</p>
+    <video controls playsinline preload="metadata" poster="assets/demo/mapping-dashboard.png" aria-label="珊瑚礁 RGB–FLS 建图回放">
+      <source src="mapping-demo.mp4" type="video/mp4">
+      <a href="mapping-demo.mp4" download>下载 MP4</a>
+    </video>
+    <nav class="actions" aria-label="演示资源">
+      <a href="mapping-demo.mp4" download>下载 MP4 · 约 38 MB</a>
+      <a href="mapping-final.png">查看最终点云近景</a>
+    </nav>
+    <p>同一画面展示 RGB、前视声呐、AUV 第三视角、俯视航线和在线点云。停采后切换至离线细化结果。</p>
+  </main>
+</body>
+</html>

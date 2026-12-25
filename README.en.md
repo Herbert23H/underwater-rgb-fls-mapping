@@ -1,12 +1,12 @@
 # Underwater RGB–FLS Depth and 3D Mapping
 
-[中文](README.md) · [Simulation tools and pipeline](PIPELINE.md#english-quick-start) · [Mapping video](mapping-demo.mp4) · [Simulation samples](simulation-samples.zip) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
+[中文](README.md) · [Simulation tools and pipeline](PIPELINE.md#english-quick-start) · [Watch the mapping demo](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [Simulation samples](simulation-samples.zip) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
 
 This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. The **1080p, 30 fps** reef demo pairs RGB and sonar feeds with a third-person AUV camera and a north-up route display. The center panel replays causal map growth. After capture, an orbit and push-in reveal details in the refined map.
 
-[![Play the reef mapping video](assets/demo/mapping-dashboard.png)](mapping-demo.mp4)
+[![Play the reef mapping video](assets/demo/mapping-dashboard.png)](https://herbert23h.github.io/underwater-rgb-fls-mapping/)
 
-[Watch the full video](mapping-demo.mp4) · [Full-resolution dashboard](assets/demo/mapping-dashboard.png) · [Final reef map close-up](mapping-final.png)
+[Play in your browser](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [Download the MP4](https://herbert23h.github.io/underwater-rgb-fls-mapping/mapping-demo.mp4) · [Final reef map close-up](mapping-final.png)
 
 The [industrial simulation toolkit](PIPELINE.md#english-quick-start) includes GLB generation and mesh QA, an Unreal import script, offline survey planning, and acceptance and release tools for a four-water capture. It ships with a production GLB, a recorded multi-sensor example, and evidence from a larger capture batch.
 
@@ -17,7 +17,7 @@ The [industrial simulation toolkit](PIPELINE.md#english-quick-start) includes GL
 | **Dataset** | Synchronized RGB, FLS, camera poses and reference depth from HoloOcean under four water conditions (W0–W3). The research index contains **15,689** samples, with **10,945 / 2,344 / 2,400** in train / validation / test. Trajectory families stay within one split. | [Six public samples](simulation-samples.zip) |
 | **Calibration and synchronization** | Camera intrinsics define pixel rays, the camera-to-sonar transform relates echoes to candidate surfaces, and per-frame poses place points in a common frame. For the verified simulator rig, source RGB is **768 × 432**, both sensors tilt **15° down**, and their lateral separation is **0.10 m**. | [Coordinate conventions](EVALUATION.md#标定和坐标) |
 | **Metric depth** | RGB provides shape cues across the camera frame. FLS adds range evidence within its acoustic field of view. The combined model produces camera-axis depth in meters. | [Reef](depth-reef.png) · [Helicopter](depth-helicopter.png) |
-| **Point-cloud registration and fusion** | Known camera poses align colored points. The online map checks support from earlier observations. After capture, a second pass uses past and future observations and exports a refined map alongside the online result. | [Mapping replay](mapping-demo.mp4) · [Held-out comparison](mapping-comparison.png) |
+| **Point-cloud registration and fusion** | Known camera poses align colored points. The online map checks support from earlier observations. After capture, a second pass uses past and future observations and exports a refined map alongside the online result. | [Mapping replay](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [Held-out comparison](mapping-comparison.png) |
 | **3D Gaussian splatting** | Backprojected metric depth from the reference views initializes Gaussian centers. Feed-forward generation and per-scene optimization are evaluated at the same held-out camera poses. | [Matched comparison](assets/3dgs/matched-reef.jpg) · [Fitted Gaussian PLY](assets/3dgs/reef-w3-gaussians.ply) |
 
 ## Dataset coverage and simulated rig
