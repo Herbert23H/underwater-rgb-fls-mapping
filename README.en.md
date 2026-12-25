@@ -4,7 +4,7 @@
 
 This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. The **1080p, 30 fps** reef demo pairs RGB and sonar feeds with a third-person AUV camera and a north-up route display. The center panel replays causal map growth. After capture, an orbit and push-in reveal details in the refined map.
 
-![Reef mapping replay](mapping-preview.gif)
+[![Play the reef mapping video](assets/demo/mapping-dashboard.png)](mapping-demo.mp4)
 
 [Watch the full video](mapping-demo.mp4) · [Full-resolution dashboard](assets/demo/mapping-dashboard.png) · [Final reef map close-up](mapping-final.png)
 

@@ -4,7 +4,7 @@
 
 用同步的水下 RGB、前视声呐（FLS）和相机位姿恢复公制深度，把不同航点的观测对齐成彩色三维地图，并从重建场景渲染未参与拟合的新视角。新版 **1080p · 30 fps** 演示重采了同一片珊瑚礁，左侧对照 RGB 和 FLS，右侧显示 AUV 第三人称追踪画面和俯视航线。中间回放在线地图的累积，停采后切至离线成图，并环绕拉近查看礁体细节。
 
-![珊瑚礁建图回放，中间为彩色点云，左侧为 RGB 与声呐，右侧为 AUV 追踪画面和俯视航线](mapping-preview.gif)
+[![点击播放珊瑚礁建图视频，中间为彩色点云，左侧为 RGB 与声呐，右侧为 AUV 追踪画面和俯视航线](assets/demo/mapping-dashboard.png)](mapping-demo.mp4)
 
 [播放完整视频](mapping-demo.mp4) · [查看五视窗截图](assets/demo/mapping-dashboard.png) · [查看最终礁体高清近景](mapping-final.png)
 
