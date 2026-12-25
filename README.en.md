@@ -2,11 +2,11 @@
 
 [中文](README.md) · [Simulation tools and pipeline](PIPELINE.md#english-quick-start) · [Mapping video](mapping-demo.mp4) · [Simulation samples](simulation-samples.zip) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
 
-This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. In the reef demo, a simulated AUV builds a map as it moves. After capture, a second pass uses observations on both sides of each frame to refine the map.
+This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. The **1080p, 30 fps** reef demo pairs RGB and sonar feeds with a third-person AUV camera and a north-up route display. The center panel replays causal map growth. After capture, an orbit and push-in reveal details in the refined map.
 
 ![Reef mapping replay](mapping-preview.gif)
 
-[Full-resolution close-up of the final reef map](mapping-final.png)
+[Watch the full video](mapping-demo.mp4) · [Full-resolution dashboard](assets/demo/mapping-dashboard.png) · [Final reef map close-up](mapping-final.png)
 
 The [industrial simulation toolkit](PIPELINE.md#english-quick-start) includes GLB generation and mesh QA, an Unreal import script, offline survey planning, and acceptance and release tools for a four-water capture. It ships with a production GLB, a recorded multi-sensor example, and evidence from a larger capture batch.
 
@@ -36,7 +36,7 @@ The calibration example includes the original camera intrinsics, sonar bins, sen
 
 [Helicopter depth comparison](depth-helicopter.png) · [Held-out map reprojections](mapping-comparison.png)
 
-On the reef simulation, offline refinement reduced depth AbsRel from **0.0839 to 0.0732** on pixels covered by both maps across 30 held-out views. Accurate coverage increased from **24.02% to 36.20%**. On an RTX 3080, the simulator-file-to-preview-publication median was **238 ms** at a wall-clock input rate of about **0.91 Hz**. A separate sustained 5 Hz replay backed up and reached **3.97 s P95**. See the [evaluation notes](EVALUATION.md) for the measurement definitions.
+In the earlier concurrent capture-and-mapping run, offline refinement reduced depth AbsRel from **0.0839 to 0.0732** on pixels covered by both maps across 30 held-out views. Accurate coverage increased from **24.02% to 36.20%**. On an RTX 3080, the simulator-file-to-preview-publication median was **238 ms** at a wall-clock input rate of about **0.91 Hz**. A separate sustained 5 Hz replay backed up and reached **3.97 s P95**. See the [evaluation notes](EVALUATION.md) for the measurement definitions.
 
 ## 3DGS and novel-view rendering
 
