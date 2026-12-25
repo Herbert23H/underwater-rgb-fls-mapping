@@ -1,12 +1,14 @@
 # 水下 RGB–FLS 深度估计与三维建图
 
-[English](README.en.md) · [建图视频](mapping-demo.mp4) · [仿真样例](simulation-samples.zip) · [标定样例](assets/calibration/simulated-rig-example.json) · [3DGS 新视角](#3dgs-重建与新视角渲染) · [评估协议](EVALUATION.md)
+[English](README.en.md) · [仿真工具与采集管线](PIPELINE.md) · [建图视频](mapping-demo.mp4) · [仿真样例](simulation-samples.zip) · [3DGS 新视角](#3dgs-重建与新视角渲染) · [评估协议](EVALUATION.md)
 
 用同步的水下 RGB、前视声呐（FLS）和相机位姿恢复公制深度，把不同航点的观测对齐成彩色三维地图，并从重建场景渲染未参与拟合的新视角。下面的演示记录了仿真 AUV 绕礁采集、在线地图逐步积累和停采后展示离线细化地图的过程。
 
 ![珊瑚礁建图回放，左侧显示相机与声呐，右侧显示彩色地图和 AUV 航迹](mapping-preview.gif)
 
 [查看最终礁体高清近景](mapping-final.png)
+
+**可运行的工业仿真工具**覆盖 GLB 生成和网格检查、UE5 导入尺寸核对、自动航迹候选、四水体采集验收和小批量发布。工具页附工业涵管资产、实采样例、实际生产批次记录与一组失败排查案例。 [打开工具页](PIPELINE.md)
 
 ## 从采集到新视角
 

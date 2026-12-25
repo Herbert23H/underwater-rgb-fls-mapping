@@ -1,0 +1,11 @@
+{
+  "destination": "/Game/UnderwaterShowcase/ImportQA",
+  "report": "ue-import-report.json",
+  "tolerance_m": 0.03,
+  "assets": [
+    {
+      "glb": "examples/ParallelBypassCulverts.glb",
+      "expected_ue_extent_m": [12.46, 5.65, 2.98]
+    }
+  ]
+}

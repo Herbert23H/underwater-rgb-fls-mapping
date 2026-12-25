@@ -1,0 +1,102 @@
+{
+  "scope": "Extracted simulator production evidence, independent of the portable examples",
+  "asset_glb": "ParallelBypassCulverts.glb",
+  "production_maps": {
+    "W0": {
+      "ue_extent_xyz_m": [
+        12.46,
+        5.65,
+        2.9800000095367434
+      ],
+      "bypass_bores_clear": 2,
+      "main_bore_clear": true,
+      "main_wall_hit": true,
+      "header_surface_depth_m": [
+        4.907000475855932,
+        4.043000054781905,
+        3.428999938964844
+      ]
+    },
+    "W1": {
+      "ue_extent_xyz_m": [
+        12.46,
+        5.65,
+        2.9800000095367434
+      ],
+      "bypass_bores_clear": 2,
+      "main_bore_clear": true,
+      "main_wall_hit": true,
+      "header_surface_depth_m": [
+        4.907000475855932,
+        4.043000054781905,
+        3.428999938964844
+      ]
+    },
+    "W2": {
+      "ue_extent_xyz_m": [
+        12.46,
+        5.65,
+        2.9800000095367434
+      ],
+      "bypass_bores_clear": 2,
+      "main_bore_clear": true,
+      "main_wall_hit": true,
+      "header_surface_depth_m": [
+        4.907000475855932,
+        4.043000054781905,
+        3.428999938964844
+      ]
+    },
+    "W3": {
+      "ue_extent_xyz_m": [
+        12.46,
+        5.65,
+        2.9800000095367434
+      ],
+      "bypass_bores_clear": 2,
+      "main_bore_clear": true,
+      "main_wall_hit": true,
+      "header_surface_depth_m": [
+        4.907000475855932,
+        4.043000054781905,
+        3.428999938964844
+      ]
+    }
+  },
+  "industrial_batch_2": {
+    "status": "structural_checks_passed",
+    "route_count": 16,
+    "run_count": 64,
+    "primary_frames": 384,
+    "all_frames_calibration_checked": 1152,
+    "four_water": {
+      "four_water_stations": 96,
+      "strict_luma_W0_gt_W1_gt_W2_gt_W3": 15
+    },
+    "paired_to_W0": {
+      "W1": {
+        "pose_within_1e-5": 96,
+        "depth_raw_equal": 96,
+        "sonar_equal": 96,
+        "rgb_different": 96
+      },
+      "W2": {
+        "pose_within_1e-5": 96,
+        "depth_raw_equal": 96,
+        "sonar_equal": 96,
+        "rgb_different": 96
+      },
+      "W3": {
+        "pose_within_1e-5": 96,
+        "depth_raw_equal": 96,
+        "sonar_equal": 96,
+        "rgb_different": 96
+      }
+    },
+    "included_totals_by_split": {
+      "test": 2400,
+      "train": 10945,
+      "val": 2344
+    }
+  }
+}

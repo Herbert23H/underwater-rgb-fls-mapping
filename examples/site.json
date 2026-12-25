@@ -1,0 +1,14 @@
+{
+  "bounds_m": [[-14, -12, -9], [14, 12, -2]],
+  "obstacles_m": [
+    [[-4.8, -0.9, -8.2], [-4.3, 0.9, -4.4]],
+    [[0.8, 2.6, -8.5], [2.3, 4.0, -3.8]],
+    [[7.0, -6.2, -8.5], [8.3, -4.7, -4.0]]
+  ],
+  "clearance_m": 0.55,
+  "stations_per_route": 6,
+  "targets": [
+    {"id": "manifold-demo", "facility": "manifold", "split": "train", "xyz_m": [0, 0, -6]},
+    {"id": "culvert-demo", "facility": "culvert", "split": "test", "xyz_m": [9, 5, -6]}
+  ]
+}

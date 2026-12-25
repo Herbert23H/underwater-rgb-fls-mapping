@@ -1,12 +1,14 @@
 # Underwater RGB–FLS Depth and 3D Mapping
 
-[中文](README.md) · [Mapping video](mapping-demo.mp4) · [Simulation samples](simulation-samples.zip) · [Calibration record](assets/calibration/simulated-rig-example.json) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
+[中文](README.md) · [Simulation tools and pipeline](PIPELINE.md#english-quick-start) · [Mapping video](mapping-demo.mp4) · [Simulation samples](simulation-samples.zip) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
 
 This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. In the reef demo, a simulated AUV builds a map as it moves. After capture, a second pass uses observations on both sides of each frame to refine the map.
 
 ![Reef mapping replay](mapping-preview.gif)
 
 [Full-resolution close-up of the final reef map](mapping-final.png)
+
+The [industrial simulation toolkit](PIPELINE.md#english-quick-start) includes GLB generation and mesh QA, an Unreal import script, offline survey planning, and acceptance and release tools for a four-water capture. It ships with a production GLB, a recorded multi-sensor example, and evidence from a larger capture batch.
 
 ## From capture to novel views
 
