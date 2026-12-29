@@ -24,26 +24,15 @@
       <a href="https://github.com/Herbert23H/underwater-rgb-fls-mapping">GitHub 仓库</a>
     </header>
     <p>Coral reef survey · RGB–FLS · 1080p / 30 fps</p>
-    <video id="reef-demo" controls playsinline preload="metadata" poster="assets/demo/mapping-dashboard.png" aria-label="珊瑚礁 RGB–FLS 建图回放">
+    <video controls playsinline preload="metadata" poster="assets/demo/mapping-dashboard.png" aria-label="珊瑚礁 RGB–FLS 建图回放">
       <source src="mapping-demo.mp4" type="video/mp4">
       <a href="mapping-demo.mp4" download>下载 MP4</a>
     </video>
     <nav class="actions" aria-label="演示资源">
-      <a id="reef-3dgs" href="mapping-demo.mp4#t=52.03">跳到 3DGS 运镜 · 0:52</a>
       <a href="mapping-demo.mp4" download>下载 MP4</a>
       <a href="mapping-final.png">查看最终点云近景</a>
     </nav>
     <p>同一画面展示 RGB、前视声呐、AUV 第三视角、俯视航线和在线点云。停采后依次展示离线细化点云和同一礁区的 3DGS 运镜。视频配有原创水下氛围音乐。</p>
   </main>
-  <script>
-    const video = document.getElementById('reef-demo');
-    document.getElementById('reef-3dgs').addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      if (video.readyState === 0) return;
-      event.preventDefault();
-      video.currentTime = 52.03;
-      video.play().catch(() => {});
-    });
-  </script>
 </body>
 </html>
