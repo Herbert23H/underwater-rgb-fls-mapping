@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="珊瑚礁 RGB–FLS 建图演示，含 AUV 追踪、俯视航线和离线点云环视。">
+  <meta name="description" content="珊瑚礁 RGB–FLS 建图演示，含 AUV 追踪、俯视航线、离线点云与同场景 3DGS 运镜。">
   <title>珊瑚礁建图演示 · RGB–FLS</title>
   <style>
     :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0b161e; color: #ecf5f5; }
@@ -24,15 +24,26 @@
       <a href="https://github.com/Herbert23H/underwater-rgb-fls-mapping">GitHub 仓库</a>
     </header>
     <p>Coral reef survey · RGB–FLS · 1080p / 30 fps</p>
-    <video controls playsinline preload="metadata" poster="assets/demo/mapping-dashboard.png" aria-label="珊瑚礁 RGB–FLS 建图回放">
+    <video id="reef-demo" controls playsinline preload="metadata" poster="assets/demo/mapping-dashboard.png" aria-label="珊瑚礁 RGB–FLS 建图回放">
       <source src="mapping-demo.mp4" type="video/mp4">
       <a href="mapping-demo.mp4" download>下载 MP4</a>
     </video>
     <nav class="actions" aria-label="演示资源">
+      <a id="reef-3dgs" href="mapping-demo.mp4#t=52.03">跳到 3DGS 运镜 · 0:52</a>
       <a href="mapping-demo.mp4" download>下载 MP4</a>
       <a href="mapping-final.png">查看最终点云近景</a>
     </nav>
-    <p>同一画面展示 RGB、前视声呐、AUV 第三视角、俯视航线和在线点云。停采后切换至离线细化结果。视频配有原创水下氛围音乐。</p>
+    <p>同一画面展示 RGB、前视声呐、AUV 第三视角、俯视航线和在线点云。停采后依次展示离线细化点云和同一礁区的 3DGS 运镜。视频配有原创水下氛围音乐。</p>
   </main>
+  <script>
+    const video = document.getElementById('reef-demo');
+    document.getElementById('reef-3dgs').addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (video.readyState === 0) return;
+      event.preventDefault();
+      video.currentTime = 52.03;
+      video.play().catch(() => {});
+    });
+  </script>
 </body>
 </html>

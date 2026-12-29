@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Simulation tools and pipeline](PIPELINE.md#english-quick-start) · [Watch the mapping demo](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [Simulation samples](simulation-samples.zip) · [3DGS results](#3dgs-and-novel-view-rendering) · [Evaluation protocol](EVALUATION.md)
 
-This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. The **1080p, 30 fps** reef demo pairs RGB and sonar feeds with a third-person AUV camera and a north-up route display. The center panel replays causal map growth. After capture, an orbit and push-in reveal details in the refined map.
+This project estimates metric depth from synchronized underwater RGB and forward-looking sonar (FLS), registers colored points across views, and renders new views from a fitted 3D Gaussian scene. The **1080p, 30 fps** reef demo pairs RGB and sonar feeds with a third-person AUV camera and a north-up route display. It follows causal map growth and an offline point-cloud orbit with a 3DGS camera move through the same reef, starting at **0:52**.
 
 [![Play the reef mapping video](assets/demo/mapping-dashboard.png)](https://herbert23h.github.io/underwater-rgb-fls-mapping/)
 

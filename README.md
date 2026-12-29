@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [仿真工具与采集管线](PIPELINE.md) · [在线播放建图视频](https://herbert23h.github.io/underwater-rgb-fls-mapping/) · [仿真样例](simulation-samples.zip) · [3DGS 新视角](#3dgs-重建与新视角渲染) · [评估协议](EVALUATION.md)
 
-用同步的水下 RGB、前视声呐（FLS）和相机位姿恢复公制深度，把不同航点的观测对齐成彩色三维地图，并从重建场景渲染未参与拟合的新视角。新版 **1080p · 30 fps** 演示重采了同一片珊瑚礁，左侧对照 RGB 和 FLS，右侧显示 AUV 第三人称追踪画面和俯视航线。中间回放在线地图的累积，停采后切至离线成图，并环绕拉近查看礁体细节。
+用同步的水下 RGB、前视声呐（FLS）和相机位姿恢复公制深度，把不同航点的观测对齐成彩色三维地图，并从重建场景渲染未参与拟合的新视角。**1080p · 30 fps** 演示重采了同一片珊瑚礁，左侧对照 RGB 和 FLS，右侧显示 AUV 第三人称追踪画面和俯视航线。中间回放在线地图的累积，随后展示离线点云环视，并从 **0:52** 起接上同一礁区的 3DGS 连续渲染。
 
 [![点击打开珊瑚礁建图播放器，中间为彩色点云，左侧为 RGB 与声呐，右侧为 AUV 追踪画面和俯视航线](assets/demo/mapping-dashboard.png)](https://herbert23h.github.io/underwater-rgb-fls-mapping/)
 
